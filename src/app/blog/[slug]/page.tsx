@@ -6,6 +6,7 @@ import {
   blogArticles,
   getBlogArticleBySlug,
 } from "@/lib/content/blog-articles";
+import { siteConfig } from "@/lib/site-config";
 import { buildArticleMetadata } from "@/lib/content/article-metadata";
 
 type BlogArticlePageProps = {
@@ -26,7 +27,7 @@ export async function generateMetadata({
     article,
     basePath: "/blog",
     fallbackTitle: "Blog",
-    fallbackDescription: "Mobile Apps, AI & Design",
+    fallbackDescription: siteConfig.description,
   });
 }
 

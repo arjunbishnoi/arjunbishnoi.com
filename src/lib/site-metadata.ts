@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { defaultKeywords, siteConfig } from "@/lib/site-config";
 import { socialLinks } from "@/lib/content/social-links";
-
-const personImageDescription =
-  "Developer and designer building cross-platform mobile apps at the intersection of AI and design. Functional, intelligent, and crafted with precision.";
+import { heroProfessionalTitles } from "@/lib/content/hero-content";
 
 const mainSitelinkPages = [
   { name: "Work", path: "/work" },
@@ -135,7 +133,7 @@ export const homepageJsonLd = {
       width: { "@type": "QuantitativeValue", value: 1323, unitCode: "E37" },
       height: { "@type": "QuantitativeValue", value: 1323, unitCode: "E37" },
       encodingFormat: "image/jpeg",
-      description: personImageDescription,
+      description: siteConfig.description,
       caption: siteConfig.name,
       thumbnailUrl: siteConfig.images.portrait,
       creator: { "@id": personId },
@@ -152,7 +150,7 @@ export const homepageJsonLd = {
       url: siteConfig.canonicalHomeUrl,
       image: { "@id": headshotId },
       description: siteConfig.description,
-      jobTitle: "Mobile Application Developer, AI Engineer, and UI/UX Designer",
+      jobTitle: [...heroProfessionalTitles],
       sameAs: [socialLinks.github, socialLinks.linkedin, socialLinks.behance],
       mainEntityOfPage: { "@id": profilePageId },
       worksFor: {

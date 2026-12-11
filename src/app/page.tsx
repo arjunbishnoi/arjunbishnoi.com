@@ -10,11 +10,12 @@ import { buildPageMetadata, homepageJsonLd } from "@/lib/site-metadata";
 
 export async function generateMetadata(): Promise<Metadata> {
   return buildPageMetadata({
-    title: siteConfig.name,
+    title: siteConfig.title,
     path: "/",
     description: siteConfig.description,
     includeSocial: true,
-    socialTitle: siteConfig.name,
+    imageAlt: siteConfig.shareImage.alt,
+    socialTitle: siteConfig.title,
     absoluteTitle: true,
   });
 }

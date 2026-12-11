@@ -6,13 +6,13 @@ export type HeroEducationItem = {
 }
 
 export const heroProfessionalTitles = [
-  "Cross-platform App Developer",
-  "UI/UX Designer",
-  "AI Engineer",
+  "Native iOS Developer",
+  "Machine Learning Engineer",
+  "Product Designer",
 ] as const
 
 export const heroDescription =
-  "Building cross-platform mobile apps at the intersection of AI and design. Functional, intelligent, and crafted with precision."
+  "Building native iOS apps at the intersection of AI and design. Functional, intelligent, and crafted with precision."
 
 export const heroEducationItems: HeroEducationItem[] = [
   {
