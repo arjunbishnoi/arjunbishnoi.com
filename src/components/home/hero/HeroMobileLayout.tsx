@@ -80,7 +80,7 @@ export function HeroMobileLayout({
               <HeroProfessionalTitles variant="mobile" />
 
               <p
-                className={cn("mt-[10px] text-left", HERO_MUTED_TEXT_CLASSNAME)}
+                className={cn("mt-[20px] text-left", HERO_MUTED_TEXT_CLASSNAME)}
               >
                 {heroDescription}
               </p>
