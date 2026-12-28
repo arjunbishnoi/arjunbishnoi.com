@@ -141,9 +141,8 @@ export function HeroTitleLoop() {
           {[0, 1, 2].map((copy) => (
             <span key={copy} ref={copy === 1 ? group : undefined} className="flex items-center">
               {heroProfessionalTitles.map((title) => (
-                <span key={title} className="relative px-5">
+                <span key={title} className="px-5">
                   {title}
-                  <span className="absolute right-0 top-1/2 size-1 -translate-y-1/2 translate-x-1/2 rounded-full bg-current opacity-60" />
                 </span>
               ))}
             </span>
