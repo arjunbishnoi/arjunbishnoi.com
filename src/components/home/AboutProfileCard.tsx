@@ -18,7 +18,7 @@ export function AboutProfileCard({
   return (
     <figure
       className={cn(
-        "relative w-full aspect-[4/5] overflow-hidden rounded-[40px] dark:bg-[#161616]",
+        "relative w-full aspect-[4/5] overflow-hidden rounded-[40px] dark:bg-[#242424]",
         className
       )}
     >

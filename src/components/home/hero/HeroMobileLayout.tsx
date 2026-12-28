@@ -65,7 +65,7 @@ export function HeroMobileLayout({
         <div data-about-mobile />
         <AboutProfileCard
           imageSizes="(max-width: 768px) 100vw, (min-width: 1024px) 342px, 342px"
-          className="mt-6 lg:hidden relative z-10 md:max-w-[24rem] bg-[#b6b6b6] dark:bg-[#4a4a4a]"
+          className="mt-6 lg:hidden relative z-10 md:max-w-[24rem] bg-[#b6b6b6] dark:bg-[#585858]"
           priority={!isDesktop}
         />
 
