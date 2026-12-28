@@ -1,6 +1,6 @@
 import { cn } from "@/lib/utils"
 
-type SocialBrand = "globe" | "behance" | "github" | "linkedin"
+type SocialBrand = "at-sign" | "behance" | "github" | "linkedin"
 
 type SocialBrandIconProps = {
   brand: SocialBrand
@@ -8,20 +8,19 @@ type SocialBrandIconProps = {
 }
 
 export function SocialBrandIcon({ brand, className }: SocialBrandIconProps) {
-  if (brand === "globe") {
+  if (brand === "at-sign") {
     return (
       <svg viewBox="0 0 24 24" className={cn("fill-current", className)} xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <circle cx="12" cy="12" r="12" />
-        <g 
-          fill="none" 
-          stroke="var(--neu-surface)" 
-          strokeWidth="1.6" 
-          strokeLinecap="round" 
+        <g
+          fill="none"
+          stroke="var(--neu-surface)"
+          strokeWidth="1.85"
+          strokeLinecap="round"
           strokeLinejoin="round"
         >
-           <circle cx="12" cy="12" r="9.2"/>
-           <path d="M12 2.8a15.3 15.3 0 0 1 4 9.2 15.3 15.3 0 0 1-4 9.2 15.3 15.3 0 0 1-4-9.2 15.3 15.3 0 0 1 4-9.2z"/>
-           <path d="M2.8 12h18.4"/>
+          <path d="M15.35 8.4v5.15c0 2.95 4.7 2.55 4.7-1.72a8.03 8.03 0 1 0-4.06 7.1" />
+          <ellipse cx="11.83" cy="12" rx="3.5" ry="3.74" />
         </g>
       </svg>
     )

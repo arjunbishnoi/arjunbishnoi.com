@@ -63,6 +63,7 @@ export function HeroSocialLinksRow({ variant }: HeroSocialLinksRowProps) {
       </a>
       <Link
         href="/#contact"
+        aria-label="Contact"
         onClick={handleContactClick}
         className={cn(tileClassName, "border-r neu-separator")}
       >
@@ -72,7 +73,7 @@ export function HeroSocialLinksRow({ variant }: HeroSocialLinksRowProps) {
             "text-zinc-900 dark:text-white group-hover:opacity-100 opacity-90",
           )}
         >
-          <SocialBrandIcon brand="globe" className={iconClassName} />
+          <SocialBrandIcon brand="at-sign" className={iconClassName} />
         </div>
       </Link>
       <a
