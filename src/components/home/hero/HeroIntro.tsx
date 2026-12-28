@@ -25,7 +25,7 @@ export function HeroIntro({
       <div className="w-full max-w-[1040px] mx-auto sm:px-4 lg:px-6 text-center flex flex-col items-center">
         <div className={`${LANDING_HERO_STACK_CLASSNAME} w-full`}>
           <motion.h1
-            className={PAGE_HERO_TITLE_CLASSNAME}
+            className={`${PAGE_HERO_TITLE_CLASSNAME} max-md:relative max-md:-top-1`}
             initial={
               isFirstLoad
                 ? {
