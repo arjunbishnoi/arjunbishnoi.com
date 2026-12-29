@@ -17,7 +17,7 @@ export function HeroProfessionalTitles({ variant }: HeroProfessionalTitlesProps)
     variant === "desktop" ? "flex items-center justify-start w-full" : "flex items-center justify-center w-full"
 
   return (
-    <div className={containerClassName}>
+    <div className={containerClassName} data-nosnippet="">
       {heroProfessionalTitles.map((title) => (
         <div key={title} className={rowClassName}>
           <span className={cn(HERO_SUPPORTING_TEXT_CLASSNAME, "text-zinc-900 dark:text-white")}>
