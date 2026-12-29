@@ -6,7 +6,7 @@ export const siteConfig = {
   shortName: "Arjun Bishnoi",
   url: "https://arjunbishnoi.com",
   canonicalHomeUrl: "https://arjunbishnoi.com",
-  title: `Arjun Bishnoi - ${heroProfessionalTitles.join(", ")}`,
+  title: "Arjun Bishnoi - Native iOS Dev, ML Engg. and Product Designer",
   description: heroDescription,
   sectionDescription: heroDescription,
   shareImage: {
