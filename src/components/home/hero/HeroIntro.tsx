@@ -40,6 +40,7 @@ export function HeroIntro({
             <span className="inline">Arjun Bishnoi</span>
           </motion.h1>
           <motion.div
+            data-nosnippet=""
             className={`${LANDING_HERO_SUBTITLE_CLASSNAME} flex justify-center`}
             initial={
               isFirstLoad

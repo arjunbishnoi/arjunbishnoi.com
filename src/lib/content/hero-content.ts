@@ -12,7 +12,7 @@ export const heroProfessionalTitles = [
 ] as const
 
 export const heroDescription =
-  "Building native iOS apps at the intersection of AI and design. Functional, intelligent, and crafted with precision."
+  "Building Native iOS apps at the intersection of AI and design. Functional, intelligent, and crafted with precision."
 
 export const heroEducationItems: HeroEducationItem[] = [
   {
